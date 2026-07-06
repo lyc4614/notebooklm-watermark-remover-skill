@@ -1,0 +1,4 @@
+interface:
+  display_name: "NotebookLM Watermark Remover"
+  short_description: "Batch-remove NotebookLM corner watermarks from owned images."
+  default_prompt: "Use $notebooklm-watermark-remover to remove the lower-right NotebookLM watermark from this folder and generate QA evidence."
